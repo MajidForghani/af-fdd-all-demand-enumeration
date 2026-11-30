@@ -7,7 +7,7 @@ python run_comprehensive.py --profile challenge-definitive --repetitions 3 --tim
 if errorlevel 1 goto :error
 echo.
 echo Held-out challenge completed.
-echo Send the complete study\results\challenge-definitive folder.
+echo Print the results.
 pause
 exit /b 0
 :error
