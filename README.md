@@ -49,7 +49,7 @@ results/challenge/          456 raw process records and derived analysis
 results/validation/         exhaustive-oracle validation records
 results/phase_diagnostic/   nine-instance phase-timing diagnostic and metadata
 docs/                       algorithm, design and literature-audit documents
-scripts/                    Windows helpers and manual study entry points
+scripts/                    Python study runners and analysis scripts
 figures/                    vector and raster manuscript figures
 make_manuscript_figures.py  regenerates the two reported figures
 HARDWARE.md                 benchmark hardware, software, and run limits.
