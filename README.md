@@ -52,7 +52,7 @@ docs/                       algorithm, design and literature-audit documents
 scripts/                    Windows helpers and manual study entry points
 figures/                    vector and raster manuscript figures
 make_manuscript_figures.py  regenerates the two reported figures
-HARDWARE.md                 benchmark machine details and remaining questions
+HARDWARE.md                 benchmark hardware, software, and run limits.
 REPRODUCE.md                commands for validation, reruns and reanalysis
 PROVENANCE.md               versions, seeds, naming and interpretation notes
 MANIFEST_SHA256.txt         release-file integrity hashes
