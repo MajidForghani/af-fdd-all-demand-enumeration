@@ -77,6 +77,6 @@ in the controlled tests.
 
 ## Experimental rule
 
-All current results must be generated afresh and labelled `AF-FDD-0.2.2`.
+The archived benchmark results were generated with AF-FDD v0.2.2..
 Correctness comparisons should use complete output digests whenever feasible;
 count-only runs are not substitutes for explicit-enumeration timing.
